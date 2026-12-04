@@ -189,4 +189,57 @@
       if (e.key === 'Escape') closeDrawer();
     });
   }
+
+  /* ---------- Start dropdown (download options) ---------- */
+  var startDropdown = document.getElementById('start-dropdown');
+  var startTrigger = document.getElementById('start-trigger');
+  if (startDropdown && startTrigger) {
+    function closeStart() {
+      startDropdown.classList.remove('open');
+      startTrigger.setAttribute('aria-expanded', 'false');
+    }
+    startTrigger.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var isOpen = startDropdown.classList.contains('open');
+      closeStart();
+      if (!isOpen) {
+        startDropdown.classList.add('open');
+        startTrigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (!startDropdown.contains(e.target)) closeStart();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeStart();
+    });
+    startDropdown.querySelectorAll('.start-option').forEach(function (item) {
+      item.addEventListener('click', closeStart);
+    });
+  }
+
+  /* ---------- Drawer download dropdown ---------- */
+  var drawerDownload = document.getElementById('drawer-dropdown');
+  var drawerDownloadTrigger = document.getElementById('drawer-download-trigger');
+  if (drawerDownload && drawerDownloadTrigger) {
+    function closeDrawerDownload() {
+      drawerDownload.classList.remove('open');
+      drawerDownloadTrigger.setAttribute('aria-expanded', 'false');
+    }
+    drawerDownloadTrigger.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var isOpen = drawerDownload.classList.contains('open');
+      closeDrawerDownload();
+      if (!isOpen) {
+        drawerDownload.classList.add('open');
+        drawerDownloadTrigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+    drawerDownload.querySelectorAll('.start-option').forEach(function (item) {
+      item.addEventListener('click', closeDrawerDownload);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeDrawerDownload();
+    });
+  }
 })();
