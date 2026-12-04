@@ -42,7 +42,26 @@
         <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
       </nav>
       <div class="header-actions">
-        <a href="#cta" class="btn btn-primary btn-sm">ابدأ الآن</a>
+        <div class="start-dropdown" id="start-dropdown">
+          <button type="button" class="btn btn-primary btn-sm start-trigger" id="start-trigger" aria-haspopup="true" aria-expanded="false">
+            ابدأ الآن
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="start-menu" id="start-menu" role="menu">
+            <div class="start-options">
+              <a href="https://github.com/ttreda8aa-ops/web_info/releases/latest/download/nitaq.apk" download role="menuitem" class="start-option">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                <strong>الهاتف</strong>
+                <small>أندرويد — APK</small>
+              </a>
+              <button type="button" role="menuitem" aria-disabled="true" disabled class="start-option disabled">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <strong>ويندوز</strong>
+                <small>قريباً</small>
+              </button>
+            </div>
+          </div>
+        </div>
         <button class="nav-toggle" id="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
@@ -58,7 +77,28 @@
     <a href="#pricing" class="drawer-link">الأسعار</a>
     <a href="#how" class="drawer-link">كيف يعمل</a>
     <a href="#faq" class="drawer-link">الأسئلة الشائعة</a>
-    <a href="#cta" class="btn btn-primary drawer-cta">ابدأ الآن</a>
+    <div class="drawer-dropdown" id="drawer-dropdown">
+      <button type="button" class="btn btn-primary drawer-download-btn" id="drawer-download-trigger" aria-haspopup="true" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        تحميل التطبيق
+        <svg class="drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="drawer-download-menu" id="drawer-download-menu">
+        <div class="start-options">
+          <a href="https://github.com/ttreda8aa-ops/web_info/releases/latest/download/nitaq.apk" download class="start-option">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            <strong>الهاتف</strong>
+            <small>أندرويد — APK</small>
+          </a>
+          <button type="button" disabled aria-disabled="true" class="start-option disabled">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <strong>ويندوز</strong>
+            <small>قريباً</small>
+          </button>
+        </div>
+      </div>
+    </div>
+    <a href="#cta" class="btn btn-primary drawer-cta">اشترك الآن</a>
   </div>
   <div class="drawer-scrim" id="drawer-scrim" aria-hidden="true"></div>
 
@@ -76,7 +116,7 @@
             نظام متكامل لإدارة عملك بالعربية
           </span>
           <h1 class="hero-title">تحكّم كامل بمبيعاتك<br>ومخزونك <span class="grad-text">من مكان واحد</span></h1>
-          <p class="hero-sub">نطاق يجمع بين الكاشير، المخزون، العملاء، الموردين، المالية والتقارير في تطبيق سطح مكتب سريع وموثوق — بياناتك محفوظة على جهازك بالكامل.</p>
+          <p class="hero-sub">نطاق يجمع بين الكاشير، المخزون، العملاء، الموردين، المالية والتقارير في تطبيق أندرويد سريع وموثوق — بياناتك محفوظة على جهازك بالكامل.</p>
           <div class="hero-cta">
             <a href="#features" class="btn btn-primary btn-lg">اكتشف المميزات</a>
             <a href="#modules" class="btn btn-ghost btn-lg">أقسام النظام</a>
@@ -678,7 +718,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </div>
             <h3>ثبّت التطبيق</h3>
-            <p>تثبيت سريع على جهازك بويندوز، بدون إعدادات معقدة.</p>
+            <p>حمّل ملف APK وثبّته على جوال أندرويد بخطوات بسيطة، بدون إعدادات معقدة.</p>
           </div>
           <div class="step reveal" style="--d:1">
             <span class="step-num">2</span>
@@ -742,6 +782,13 @@
               <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-a"><p>داخل العراق: عبر آسياسيل ميزة أو سوبركي. خارج العراق: عبر بينانس (USDT). بعد تأكيد الدفع نفعّل اشتراكك فوراً.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>كيف أثبّت التطبيق على جوال أندرويد؟</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-a"><p>من زر «ابدأ الآن» في أعلى الصفحة اختر «الهاتف (أندرويد)»، وانتظر اكتمال التنزيل. افتح الملف من إشعار التنزيل واسمح بالتثبيت من مصادر غير معروفة مرة واحدة. بعد التثبيت سجّل الدخول وابدأ — بياناتك محفوظة محلياً على جهازك.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-q" aria-expanded="false">
